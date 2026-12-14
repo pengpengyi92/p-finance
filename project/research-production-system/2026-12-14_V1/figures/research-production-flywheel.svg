@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 1280 840" role="img" aria-labelledby="title desc">
+<title id="title">Research Production System V1.0</title>
+<desc id="desc">A two-row research production flow from research direction through literature review, proposal, experimental design, authorized execution, scientific validation, manuscript and peer review, with feedback and research capital inputs. This diagram describes a workflow, not completed research.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536c82"/></marker></defs>
+<rect width="1280" height="840" rx="16" fill="#f5f7fa"/>
+<rect width="1280" height="133" rx="16" fill="#102a43"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="36" font-size="15" font-weight="bold" letter-spacing="2" fill="#94c7f7">RPS V1.0  /  RESEARCH PRODUCTION SYSTEM</text>
+<text x="48" y="78" font-size="34" font-weight="bold" fill="#fff">From research preparation to scientific output</text>
+<text x="48" y="108" font-size="16" fill="#d5e6f5">2026-12-14T12:24:25+08:00  ·  Evidence-first research workflow</text>
+<text x="48" y="175" font-size="19" font-weight="bold" fill="#102a43">01  Research production flywheel</text>
+<g fill="#fff" stroke="#b7c9d9" stroke-width="1.5">
+<rect x="48" y="200" width="272" height="99" rx="10"/><rect x="352" y="200" width="272" height="99" rx="10"/><rect x="656" y="200" width="272" height="99" rx="10"/><rect x="960" y="200" width="272" height="99" rx="10"/>
+<rect x="960" y="360" width="272" height="99" rx="10"/><rect x="656" y="360" width="272" height="99" rx="10"/><rect x="352" y="360" width="272" height="99" rx="10"/><rect x="48" y="360" width="272" height="99" rx="10"/>
+</g>
+<g font-size="16" font-weight="bold" fill="#102a43"><text x="64" y="228">01  Research direction</text><text x="368" y="228">02  Literature review</text><text x="672" y="228">03  Research proposal</text><text x="976" y="228">04  Experiment design</text><text x="976" y="388">05  Authorized execution</text><text x="672" y="388">06  Scientific validation</text><text x="368" y="388">07  Paper production</text><text x="64" y="388">08  Peer review &amp; release</text></g>
+<g font-size="14" fill="#52687c"><text x="64" y="253">Research statement</text><text x="64" y="275">Question and scope</text><text x="368" y="253">Paper matrix · Baselines</text><text x="368" y="275">Verified gap</text><text x="672" y="253">Falsifiable hypothesis</text><text x="672" y="275">Methods and deliverables</text><text x="976" y="253">Controls · Ablations</text><text x="976" y="275">Metrics and decision rules</text><text x="976" y="413">GPU / CPU · Run manifests</text><text x="976" y="435">Approved data and budget</text><text x="672" y="413">Independent evaluation</text><text x="672" y="435">Replication · Uncertainty</text><text x="368" y="413">Manuscript · Figures</text><text x="368" y="435">Claim–evidence audit</text><text x="64" y="413">Coauthor review · Revision</text><text x="64" y="435">Submission when ready</text></g>
+<g fill="none" stroke="#536c82" stroke-width="2" marker-end="url(#arrow)"><path d="M323 250H348"/><path d="M627 250H652"/><path d="M931 250H956"/><path d="M1096 302V356"/><path d="M957 410H932"/><path d="M653 410H628"/><path d="M349 410H324"/><path d="M48 408H26V250H44"/></g>
+<text x="49" y="492" font-size="14" fill="#52687c">Feedback: reviewer questions, failed experiments, new hypotheses, resource requests</text>
+<text x="48" y="537" font-size="19" font-weight="bold" fill="#102a43">02  Research capital and feasibility</text>
+<g fill="#e8f0f8" stroke="#b7c9d9"><rect x="48" y="558" width="221" height="75" rx="9"/><rect x="289" y="558" width="221" height="75" rx="9"/><rect x="530" y="558" width="221" height="75" rx="9"/><rect x="771" y="558" width="221" height="75" rx="9"/><rect x="1012" y="558" width="220" height="75" rx="9"/></g>
+<g font-size="15" font-weight="bold" fill="#102a43"><text x="64" y="585">Human capital</text><text x="305" y="585">Computing capital</text><text x="546" y="585">Data capital</text><text x="787" y="585">Funding</text><text x="1028" y="585">Collaboration</text></g>
+<g font-size="13" fill="#52687c"><text x="64" y="609">Skills · Research time</text><text x="305" y="609">GPU · CPU · RAM · Network</text><text x="546" y="609">Provenance · Rights</text><text x="787" y="609">Budget · Approval · Spend</text><text x="1028" y="609">PI · Peers · Review</text></g>
+<g fill="none" stroke="#536c82" stroke-width="1.8" marker-end="url(#arrow)"><path d="M158 636V659H635"/><path d="M400 636V659H635"/><path d="M640 636V678"/><path d="M881 636V659H645"/><path d="M1122 636V659H645"/></g>
+<rect x="238" y="683" width="804" height="83" rx="12" fill="#102a43"/>
+<text x="640" y="715" font-size="21" font-weight="bold" text-anchor="middle" fill="#fff">Validated scientific artifacts</text>
+<text x="640" y="744" font-size="15" text-anchor="middle" fill="#d5e6f5">Evidence · Reproducible code · Manuscript · New research questions</text>
+<text x="48" y="811" font-size="13" fill="#52687c">Workflow diagram. CPU synthetic example tested; real GPU runs, funding and paper submission not established.</text>
+</g></svg>
