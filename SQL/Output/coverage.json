@@ -1,9 +1,9 @@
 {
   "window": "2016Q1–2025Q4",
-  "companies": 3,
-  "raw_fact_rows": 14905,
-  "quarter_fact_rows": 14686,
-  "quarter_fact_nonnull": 13330,
+  "companies": 5,
+  "raw_fact_rows": 27186,
+  "quarter_fact_rows": 25739,
+  "quarter_fact_nonnull": 22525,
   "coverage": [
     {
       "ticker": "000001.SZ",
@@ -93,6 +93,87 @@
       "dates_with_at_least_one_fact": 40,
       "expected_dates": 40,
       "distinct_metrics": 10,
+      "missing_dates": []
+    },
+    {
+      "ticker": "3690.HK",
+      "company": "Meituan",
+      "statement": "income",
+      "reported_fact_rows": 1638,
+      "dates_with_at_least_one_fact": 36,
+      "expected_dates": 40,
+      "distinct_metrics": 78,
+      "missing_dates": [
+        "2016-03-31",
+        "2016-06-30",
+        "2016-09-30",
+        "2017-03-31"
+      ]
+    },
+    {
+      "ticker": "3690.HK",
+      "company": "Meituan",
+      "statement": "balance",
+      "reported_fact_rows": 1784,
+      "dates_with_at_least_one_fact": 33,
+      "expected_dates": 40,
+      "distinct_metrics": 65,
+      "missing_dates": [
+        "2016-03-31",
+        "2016-06-30",
+        "2016-09-30",
+        "2017-03-31",
+        "2017-06-30",
+        "2017-09-30",
+        "2018-03-31"
+      ]
+    },
+    {
+      "ticker": "3690.HK",
+      "company": "Meituan",
+      "statement": "cashflow",
+      "reported_fact_rows": 1560,
+      "dates_with_at_least_one_fact": 33,
+      "expected_dates": 40,
+      "distinct_metrics": 303,
+      "missing_dates": [
+        "2016-03-31",
+        "2016-06-30",
+        "2016-09-30",
+        "2017-03-31",
+        "2017-09-30",
+        "2018-03-31",
+        "2018-09-30"
+      ]
+    },
+    {
+      "ticker": "600036.SH",
+      "company": "China Merchants Bank",
+      "statement": "income",
+      "reported_fact_rows": 2612,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 138,
+      "missing_dates": []
+    },
+    {
+      "ticker": "600036.SH",
+      "company": "China Merchants Bank",
+      "statement": "balance",
+      "reported_fact_rows": 2404,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 106,
+      "missing_dates": []
+    },
+    {
+      "ticker": "600036.SH",
+      "company": "China Merchants Bank",
+      "statement": "cashflow",
+      "reported_fact_rows": 2283,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 178,
       "missing_dates": []
     }
   ],
@@ -935,6 +1016,517 @@
       "period_end": "2025-12-31",
       "residual": 0.0,
       "tolerance": 20389860.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2016-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2017-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2018-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2018-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2018-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2019-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2019-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2019-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2019-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2020-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2020-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2020-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2020-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2021-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2021-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2021-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2021-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2022-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2022-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2022-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2022-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2023-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2023-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2023-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2023-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2024-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2024-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2024-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2024-12-31",
+      "residual": 0.0,
+      "tolerance": 3243549.1700000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2025-03-31",
+      "residual": 0.0,
+      "tolerance": 3339319.74,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2025-06-30",
+      "residual": 0.0,
+      "tolerance": 3301981.7500000005,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2025-09-30",
+      "residual": 0.0,
+      "tolerance": 3180340.5100000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "3690.HK",
+      "period_end": "2025-12-31",
+      "residual": 0.0,
+      "tolerance": 3469102.8000000003,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2016-03-31",
+      "residual": 0.0,
+      "tolerance": 54320420.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2016-06-30",
+      "residual": 0.0,
+      "tolerance": 55372980.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2016-09-30",
+      "residual": 0.0,
+      "tolerance": 55639900.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2016-12-31",
+      "residual": 0.0,
+      "tolerance": 59423110.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2017-03-31",
+      "residual": 0.0,
+      "tolerance": 60006740.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2017-06-30",
+      "residual": 0.0,
+      "tolerance": 61996900.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2017-09-30",
+      "residual": 0.0,
+      "tolerance": 61692390.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2017-12-31",
+      "residual": 0.0,
+      "tolerance": 62976380.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2018-03-31",
+      "residual": 0.0,
+      "tolerance": 62522380.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2018-06-30",
+      "residual": 0.0,
+      "tolerance": 65373400.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2018-09-30",
+      "residual": 0.0,
+      "tolerance": 65086810.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2018-12-31",
+      "residual": 0.0,
+      "tolerance": 67457290.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2019-03-31",
+      "residual": 0.0,
+      "tolerance": 67943470.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2019-06-30",
+      "residual": 0.0,
+      "tolerance": 71931810.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2019-09-30",
+      "residual": 0.0,
+      "tolerance": 73059250.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2019-12-31",
+      "residual": 0.0,
+      "tolerance": 74172400.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2020-03-31",
+      "residual": 0.0,
+      "tolerance": 77661140.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2020-06-30",
+      "residual": 0.0,
+      "tolerance": 80318260.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2020-09-30",
+      "residual": 0.0,
+      "tolerance": 81567000.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2020-12-31",
+      "residual": 0.0,
+      "tolerance": 83614480.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2021-03-31",
+      "residual": 0.0,
+      "tolerance": 86646410.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2021-06-30",
+      "residual": 0.0,
+      "tolerance": 88858860.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2021-09-30",
+      "residual": 0.0,
+      "tolerance": 89174400.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2021-12-31",
+      "residual": 0.0,
+      "tolerance": 92490210.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2022-03-31",
+      "residual": 0.0,
+      "tolerance": 94153790.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2022-06-30",
+      "residual": 0.0,
+      "tolerance": 97249960.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2022-09-30",
+      "residual": 0.0,
+      "tolerance": 97071110.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2022-12-31",
+      "residual": 0.0,
+      "tolerance": 101389120.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2023-03-31",
+      "residual": 0.0,
+      "tolerance": 105087520.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2023-06-30",
+      "residual": 0.0,
+      "tolerance": 107398360.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2023-09-30",
+      "residual": 0.0,
+      "tolerance": 106680090.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2023-12-31",
+      "residual": 0.0,
+      "tolerance": 110284830.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2024-03-31",
+      "residual": 0.0,
+      "tolerance": 115202260.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2024-06-30",
+      "residual": 0.0,
+      "tolerance": 115747830.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2024-09-30",
+      "residual": 0.0,
+      "tolerance": 116547630.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2024-12-31",
+      "residual": 0.0,
+      "tolerance": 121520360.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2025-03-31",
+      "residual": 0.0,
+      "tolerance": 125297920.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2025-06-30",
+      "residual": 0.0,
+      "tolerance": 126571510.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2025-09-30",
+      "residual": 0.0,
+      "tolerance": 126440750.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "600036.SH",
+      "period_end": "2025-12-31",
+      "residual": 0.0,
+      "tolerance": 130705230.00000001,
       "within_tolerance": true
     }
   ],

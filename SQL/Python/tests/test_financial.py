@@ -44,6 +44,19 @@ class FinancialTests(unittest.TestCase):
         self.assertEqual(list(q[q.metric=="total_assets"].value),[100e6,110e6])
         self.assertEqual(self.db.sql("SELECT COUNT(*) AS n FROM quarter_facts").iloc[0].n,6)
 
+    def test_mixed_discrete_and_cumulative_quarters(self):
+        self.db.ingest_rows([
+            row("revenue",10,period_type="quarter"),
+            row("revenue",25,"2024-06-30",disclosed_on="2024-08-30"),
+            row("revenue",20,"2024-09-30",period_type="quarter",disclosed_on="2024-10-30"),
+            row("revenue",90,"2024-12-31",period_type="annual",disclosed_on="2025-03-30"),
+        ])
+        q=self.db.quarters()
+        self.assertEqual(list(q.value),[10e6,15e6,20e6,45e6])
+        self.assertEqual(q.iloc[-1].state,"derived_cumulative_less_reported_quarters")
+        self.assertIn("2024-06-30:ytd",q.iloc[-1].derived_from)
+        self.assertIn("2024-09-30:quarter",q.iloc[-1].derived_from)
+
     def test_missing_prior_and_no_eps_difference(self):
         self.db.ingest_rows([row("revenue",250,"2024-06-30",disclosed_on="2024-08-30"),
                              row("basic_eps",1,unit="CNY/share"),

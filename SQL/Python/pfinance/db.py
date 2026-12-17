@@ -309,22 +309,34 @@ class FinancialDatabase:
                     # Prefer a newer cumulative vintage to stale discrete values, hence a fresh derivation.
                     r=cumulative; direct=None; value,unit=base(r); state="derived_q1"; used=[r]
                 if not instant and not direct and q>1:
-                    prev=rows.get((q-1,"ytd"))
+                    # Prefer the preceding reported YTD. If absent, use an earlier
+                    # cumulative figure plus every intervening reported discrete quarter.
+                    # Never fill a missing quarter or divide an annual flow by four.
+                    previous=[]
+                    for anchor in range(q-1,-1,-1):
+                        cumulative_prev=rows.get((anchor,"ytd")) if anchor else None
+                        if anchor and cumulative_prev is None: continue
+                        candidate=([cumulative_prev] if anchor else []) + [
+                            rows.get((i,"quarter")) for i in range(anchor+1,q)]
+                        if candidate and all(x is not None for x in candidate):
+                            previous=candidate
+                            break
                     if unit!="base" or r["metric"] in {"eps","basic_eps","diluted_eps","earnings_per_share"}:
                         value=None; state="non_additive_ytd"
-                    elif prev is None:
+                    elif not previous:
                         value=None; state="missing_prior_ytd"
                     else:
-                        previous_val,prev_u=base(prev)
-                        used.append(prev)
-                        if value is None or previous_val is None:
+                        prior_values=[base(x) for x in previous]
+                        used.extend(previous)
+                        if value is None or any(v is None for v,u in prior_values):
                             value=None; state="missing_reported_value"
-                        elif prev["scope"]!=r["scope"]:
+                        elif any(x["scope"]!=r["scope"] for x in previous):
                             value=None; state="incompatible_prior_scope"
-                        elif prev["currency"]!=r["currency"] or prev_u!=unit:
+                        elif any(x["currency"]!=r["currency"] or u!=unit for x,(v,u) in zip(previous,prior_values)):
                             value=None; state="incompatible_prior_unit"
                         else:
-                            value-=previous_val; state="derived_ytd_difference"
+                            value-=sum(v for v,u in prior_values)
+                            state="derived_ytd_difference" if len(previous)==1 and previous[0]["period_type"]=="ytd" else "derived_cumulative_less_reported_quarters"
                 if value is None and state in {"snapshot","reported_quarter","derived_q1"}:
                     state="missing_reported_value"
                 observed_dates=[x["available_on"] for x in used]

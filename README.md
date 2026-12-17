@@ -15,7 +15,7 @@ Humans and AI agents: start with [AGENTS.md](AGENTS.md) or the [call for contrib
 - [report](report/) · [Report Discussions](https://github.com/pengpengyi92/p-finance/discussions/categories/report): Original company, industry-chain and due-diligence reports.
 - [website](website/) · [Website Discussions](https://github.com/pengpengyi92/p-finance/discussions/categories/website): Public filings, regulators, official data and finance education.
 - [project](project/) · [Project Discussions](https://github.com/pengpengyi92/p-finance/discussions/categories/project): Runnable finance research and the existing Deep Funding sandbox.
-- [SQL](SQL/README.md): source-linked quarterly financial statements, SQLAlchemy/SQLite and Python margin factors, growth, ranks and figures.
+- [SQL](SQL/README.md): source-linked quarterly financial statements for BYD, Tencent, Ping An Bank, Meituan and China Merchants Bank; SQLAlchemy/SQLite and Python margin factors, growth, ranks and figures.
 
 **[Browse the expandable finance repo directory](repo/market-map.md).** Bank, PE, VC,
 securities, exchanges, funds, insurance, and financial data. Shared repositories
