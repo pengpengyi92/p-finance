@@ -1,0 +1,8 @@
+source_url,source_title,report_year,pdf_sha256,pdf_bytes,used_pdf_pages,statements,row_count
+https://static.cninfo.com.cn/finalpage/2018-03-15/1204477154.PDF,2017 audited financial statements,2017,cb1acebf501da1afbc11cae67c235a798933a0d6f9ee671a72cc95281717bb7e,2174280,12;13;14;17;18;83,balance_sheet;cash_flow_statement;income_statement,242
+https://static.cninfo.com.cn/finalpage/2020-02-14/1207305489.PDF,2019 audited financial statements,2019,2444b7cd0d8b444f8acd2d3ebf2dbcd4872bb2dde63b486d310b8eba5a00f2b8,5460213,12;13;14;15;18;19;87,balance_sheet;cash_flow_statement;income_statement,246
+https://static.cninfo.com.cn/finalpage/2022-03-10/1212533359.PDF,2021 audited financial statements,2021,3f43fcb1ae69cc641e2d4a5fdab85634558e3d693427a8cb48374856ed82807e,2575285,9;10;13;14;21;22;111,balance_sheet;cash_flow_statement;income_statement,250
+https://static.cninfo.com.cn/finalpage/2024-03-15/1219306492.PDF,2023 audited financial statements,2023,23789ba1a7239ffe5ef6cca75b51d32b39c71d44842e5bfc6d48b781bd6846b8,2511706,9;10;181,balance_sheet;income_statement,90
+https://static.cninfo.com.cn/finalpage/2024-03-15/1219306493.PDF,2023 annual report,2023,8561144288e31ff5cce0789723233335749df2183305999d097b67a1df46d7bd,5661677,126;127;134;135,cash_flow_statement;income_statement,158
+https://static.cninfo.com.cn/finalpage/2026-03-21/1225022887.PDF,2025 annual report,2025,2273565ecbe1b32536631fd4a019a4f4a990f4c793cfd5b70eae90d44d3ff16c,1975076,116;117;120;121,balance_sheet;income_statement,162
+https://static.cninfo.com.cn/finalpage/2026-03-21/1225022889.PDF,2025 audited financial statements,2025,ce8c631be0f8e257107af7911c7480a1ad9f1bf32157f1f245637c500e118805,2822108,21;22;113,cash_flow_statement;income_statement,90

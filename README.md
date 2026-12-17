@@ -17,7 +17,7 @@ Humans and AI agents: start with [AGENTS.md](AGENTS.md) or the [call for contrib
 - [project](project/) · [Project Discussions](https://github.com/pengpengyi92/p-finance/discussions/categories/project): Runnable finance research and the existing Deep Funding sandbox.
 
 
-**[Company financial statement database](project/financial-statements/README.md)** — sourced annual three-statement CSVs, SQLite/SQLAlchemy, validation and fundamental analysis. First issuer: Tencent (FY2016–FY2025).
+**[Company financial statement database](project/financial-statements/README.md)** — sourced annual three-statement CSVs, SQLite/SQLAlchemy, validation and fundamental analysis. Issuers: Tencent and Ping An Bank (FY2016–FY2025).
 
 **[Browse the expandable finance repo directory](repo/market-map.md).** Bank, PE, VC,
 securities, exchanges, funds, insurance, and financial data. Shared repositories

@@ -8,6 +8,7 @@ SQLAlchemy models, SQLite snapshots and derived research output from private wor
 | Issuer | Coverage | Project |
 |---|---|---|
 | Tencent Holdings (0700.HK) | FY2016–FY2025 consolidated IFRS, three statements | [Tencent database and analysis](tencent/) |
+| Ping An Bank (000001.SZ) | FY2016–FY2025 CAS/ASBE, three statements (bank-only then consolidated group) | [Ping An Bank database and analysis](ping-an-bank/) |
 
 ## Contributing new companies
 
