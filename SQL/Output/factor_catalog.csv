@@ -1,0 +1,36 @@
+factor,applies,description,unit,numerator,denominator,combine,sign
+gross_margin,nonfinancial,"Reported gross profit or revenue minus absolute cost of revenue, / revenue",ratio,"(('income', 'gross_profit'), ('income', 'revenue'), ('income', 'cost_of_revenue'))","('income', 'revenue')",gross,signed
+operating_margin,nonfinancial,Operating profit / revenue,ratio,"(('income', 'operating_profit'),)","('income', 'revenue')",direct,signed
+pretax_margin,nonfinancial,Profit before tax / revenue,ratio,"(('income', 'profit_before_tax'),)","('income', 'revenue')",direct,signed
+net_margin,nonfinancial,Consolidated net income / revenue,ratio,"(('income', 'net_income'),)","('income', 'revenue')",direct,signed
+parent_net_margin,nonfinancial,Net income attributable to parent / revenue,ratio,"(('income', 'parent_net_income'),)","('income', 'revenue')",direct,signed
+operating_cash_flow_margin,nonfinancial,Operating cash flow / revenue,ratio,"(('cashflow', 'operating_cash_flow'),)","('income', 'revenue')",direct,signed
+investing_cash_flow_margin,nonfinancial,Investing cash flow / revenue (signed),ratio,"(('cashflow', 'investing_cash_flow'),)","('income', 'revenue')",direct,signed
+financing_cash_flow_margin,nonfinancial,Financing cash flow / revenue (signed),ratio,"(('cashflow', 'financing_cash_flow'),)","('income', 'revenue')",direct,signed
+net_cash_change_margin,nonfinancial,Reported cash and cash equivalents change / revenue (may include FX),ratio,"(('cashflow', 'net_change_cash'),)","('income', 'revenue')",direct,signed
+total_cash_flow_margin,nonfinancial,"(CFO + CFI + CFF) / revenue, excludes FX reconciliation",ratio,"(('cashflow', 'operating_cash_flow'), ('cashflow', 'investing_cash_flow'), ('cashflow', 'financing_cash_flow'))","('income', 'revenue')",sum,signed
+free_cash_flow_margin,nonfinancial,(Operating cash flow − |cash capex paid|) / revenue; levered cash flow proxy,ratio,"(('cashflow', 'operating_cash_flow'), ('cashflow', 'capex_cash_paid'))","('income', 'revenue')",cfo_less_capex,signed
+capex_to_revenue,nonfinancial,Absolute cash capex paid / revenue,ratio,"(('cashflow', 'capex_cash_paid'),)","('income', 'revenue')",direct,absolute
+cost_of_revenue_ratio,nonfinancial,Absolute cost of revenue / revenue,ratio,"(('income', 'cost_of_revenue'),)","('income', 'revenue')",direct,absolute
+selling_expense_ratio,nonfinancial,Absolute selling expense / revenue,ratio,"(('income', 'selling_expense'),)","('income', 'revenue')",direct,absolute
+administrative_expense_ratio,nonfinancial,Absolute administrative expense / revenue,ratio,"(('income', 'administrative_expense'),)","('income', 'revenue')",direct,absolute
+rd_expense_ratio,nonfinancial,Absolute expensed R&D / revenue (not total R&D investment),ratio,"(('income', 'research_development_expense'),)","('income', 'revenue')",direct,absolute
+finance_expense_ratio,nonfinancial,Reported signed finance expense / revenue,ratio,"(('income', 'finance_expense'),)","('income', 'revenue')",direct,signed
+ebitda_margin,nonfinancial,Reported EBITDA / revenue; no inferred or adjusted EBITDA used,ratio,"(('income', 'ebitda'),)","('income', 'revenue')",direct,signed
+tax_expense_to_revenue,nonfinancial,Reported tax expense / revenue,ratio,"(('income', 'income_tax_expense'),)","('income', 'revenue')",direct,signed
+liabilities_to_assets,both,Total liabilities / period-end total assets,ratio,"(('balance', 'total_liabilities'),)","('balance', 'total_assets')",direct,signed
+equity_to_assets,both,Total equity / period-end total assets,ratio,"(('balance', 'total_equity'),)","('balance', 'total_assets')",direct,signed
+current_ratio,nonfinancial,"Current assets / current liabilities, nonfinancial only",multiple,"(('balance', 'current_assets'),)","('balance', 'current_liabilities')",direct,signed
+profit_to_ending_assets,both,Quarter net income / ending assets; not annualized ROA,ratio,"(('income', 'net_income'),)","('balance', 'total_assets')",direct,signed
+profit_to_ending_equity,both,Quarter net income / ending equity; not annualized ROE,ratio,"(('income', 'net_income'),)","('balance', 'total_equity')",direct,signed
+bank_operating_profit_to_net_revenue,bank,Bank operating profit / bank operating revenue (bank-only comparator),ratio,"(('income', 'operating_profit'),)","('income', 'revenue')",direct,signed
+bank_pretax_profit_to_net_revenue,bank,,ratio,"(('income', 'profit_before_tax'),)","('income', 'revenue')",direct,signed
+bank_net_profit_to_net_revenue,bank,,ratio,"(('income', 'net_income'),)","('income', 'revenue')",direct,signed
+bank_parent_profit_to_net_revenue,bank,,ratio,"(('income', 'parent_net_income'),)","('income', 'revenue')",direct,signed
+bank_net_interest_income_share,bank,Net interest income / net revenue; NOT bank NIM,ratio,"(('income', 'net_interest_income'),)","('income', 'revenue')",direct,signed
+bank_net_fee_income_share,bank,Net fee income / net revenue,ratio,"(('income', 'net_fee_income'),)","('income', 'revenue')",direct,signed
+bank_cost_income_ratio,bank,Business and administrative expense / net revenue; excludes impairment; issuer conventions may differ,ratio,"(('income', 'administrative_expense'),)","('income', 'revenue')",direct,absolute
+bank_total_operating_expense_to_revenue,bank,Reported total operating expense / net revenue (may include impairment; not cost-income ratio),ratio,"(('income', 'operating_expense'),)","('income', 'revenue')",direct,absolute
+bank_pre_provision_profit_to_revenue,bank,Reported pre-provision operating profit / net revenue,ratio,"(('income', 'pre_provision_operating_profit'),)","('income', 'revenue')",direct,signed
+bank_credit_impairment_to_revenue,bank,Absolute credit impairment loss / revenue; excludes other provisions,ratio,"(('income', 'credit_impairment_loss'),)","('income', 'revenue')",direct,absolute
+bank_cfo_to_net_revenue,bank,Bank CFO / net revenue (informational only; intermediation flows distort comparisons),ratio,"(('cashflow', 'operating_cash_flow'),)","('income', 'revenue')",direct,signed

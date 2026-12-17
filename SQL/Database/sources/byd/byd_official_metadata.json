@@ -1,0 +1,123 @@
+{
+  "company": "BYD Company Limited (002594.SZ)",
+  "currency": "CNY",
+  "years": "2016–2025 inclusive",
+  "source": "Independent extraction from 40 issuer filings retrieved at the statutory designated disclosure site CNINFO (publicly disclosed numerical facts; no PDF copies or secondary data published).",
+  "filing_index": "filing_index.json",
+  "period_type": "Consolidated, annual Q4 / cumulative YTD Q1–Q3, balance-level stock values instant; no quarter inference in direct data. Explicit source page is physical PDF page number (1-indexed).",
+  "units": "CNY yuan; 2022 onward semiannual/annual tabular source figures CNY thousand scaled ×1000; EPS are CNY/share (do not quarterly difference).",
+  "method": "Source table headings only, skip standalone Q3 single-quarter income table and use year-to-date. Current-period amount requires two monetary-looking cells (or conservatively omit). Multi-line label extraction for mapped fields. Additional unambiguous recognized two-value line items keep filing_ Chinese label; missing and ambiguous/unread cells excluded, never filled zero. Some incomplete supplementary/one-cell lines are omitted. Unmapped labels are not standardized across years. PDF parser is not general-purpose and mapped values manually spotchecked, not every line independently audited.",
+  "coverage": {
+    "income": {
+      "periods": 40,
+      "rows": 1408,
+      "labels": 80,
+      "metric_coverage": {
+        "revenue": 40,
+        "operating_cost": 32,
+        "cost_of_revenue": 40,
+        "business_tax_and_surcharges": 40,
+        "selling_expense": 40,
+        "administrative_expense": 40,
+        "finance_expense": 40,
+        "asset_impairment_loss": 40,
+        "investment_income": 38,
+        "operating_profit": 40,
+        "non_operating_income": 40,
+        "non_operating_expense": 40,
+        "profit_before_tax": 40,
+        "income_tax_expense": 40,
+        "net_income": 40,
+        "parent_net_income": 40,
+        "minority_profit": 40,
+        "comprehensive_income": 40,
+        "basic_eps": 40,
+        "fair_value_change_income": 36,
+        "diluted_eps": 37,
+        "research_development_expense": 31,
+        "interest_expense": 31,
+        "interest_income": 31,
+        "other_income": 31,
+        "credit_impairment_loss": 28
+      }
+    },
+    "balance": {
+      "periods": 40,
+      "rows": 2147,
+      "labels": 75,
+      "metric_coverage": {
+        "cash": 40,
+        "receivables": 39,
+        "inventory": 40,
+        "current_assets": 40,
+        "fixed_assets": 40,
+        "construction_in_progress": 40,
+        "intangible_assets": 40,
+        "goodwill": 40,
+        "noncurrent_assets": 40,
+        "total_assets": 40,
+        "short_term_borrowings": 40,
+        "payables": 36,
+        "current_liabilities": 40,
+        "long_term_borrowings": 40,
+        "bonds_payable": 25,
+        "noncurrent_liabilities": 40,
+        "total_liabilities": 40,
+        "capital_reserve": 40,
+        "retained_earnings": 40,
+        "parent_equity": 40,
+        "minority_equity": 40,
+        "total_equity": 40,
+        "contract_liabilities": 28,
+        "lease_liabilities": 24
+      }
+    },
+    "cashflow": {
+      "periods": 40,
+      "rows": 1249,
+      "labels": 51,
+      "metric_coverage": {
+        "sales_cash_received": 40,
+        "operating_cash_inflow": 40,
+        "purchase_cash_paid": 40,
+        "tax_cash_paid": 40,
+        "operating_cash_outflow": 40,
+        "operating_cash_flow": 40,
+        "investing_cash_inflow": 40,
+        "capex_cash_paid": 40,
+        "investment_cash_paid": 40,
+        "investing_cash_outflow": 40,
+        "investing_cash_flow": 40,
+        "debt_cash_received": 40,
+        "financing_cash_inflow": 40,
+        "debt_cash_repaid": 40,
+        "financing_cash_outflow": 40,
+        "financing_cash_flow": 40,
+        "net_change_cash": 40,
+        "cash_and_equivalents": 40,
+        "employee_cash_paid": 34,
+        "dividends_interest_paid": 29,
+        "fx_effect": 29
+      }
+    }
+  },
+  "checks": {
+    "total_rows": 4804,
+    "statement_periods": 120,
+    "balance_identities_passed": 40,
+    "profit_tax_net_identities_passed": 40,
+    "cashflow_identities_with_fx_passed": 29,
+    "crosscheck_provider_counts": {
+      "comparable_rows": 1324,
+      "equal_within_1_1_CNY": 1282,
+      "mismatches": 42,
+      "warning": "Provider values may be subsequently revised/reclassified, EPS split adjustments possible; direct PDF is authoritative and preserved. No provider data in public files."
+    }
+  },
+  "limitations": [
+    "PDF extraction coverage all report dates/all 3 statement tables, not every single disclosed line guaranteed complete. Unmapped ambiguous repeated labels omit later occurrences; some footnotes and EPS missing or inconsistent across share splits.",
+    "Rows are as-filed from selected annual, semiannual, quarterly reports. Subsequent corrections and changes in accounting standard may break comparability; verify revision chronology before point-in-time backtest.",
+    "Use historical quarter deltas only when cumulative basis and adjacent periods match; check accounting revisions.",
+    "Unverified raw source provider dataset separate, local only; redistribution terms unresolved."
+  ]
+}

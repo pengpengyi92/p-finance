@@ -1,0 +1,322 @@
+{
+  "2025Q1": {
+    "quarter": "Q1",
+    "year": 2025,
+    "title": "2025年一季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223309368.PDF",
+    "disclosed_on": "2025-04-26",
+    "announcement_id": "1223309368"
+  },
+  "2024Q1": {
+    "quarter": "Q1",
+    "year": 2024,
+    "title": "2024年一季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219909910.PDF",
+    "disclosed_on": "2024-04-30",
+    "announcement_id": "1219909910"
+  },
+  "2023Q1": {
+    "quarter": "Q1",
+    "year": 2023,
+    "title": "2023年一季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216651767.PDF",
+    "disclosed_on": "2023-04-28",
+    "announcement_id": "1216651767"
+  },
+  "2022Q1": {
+    "quarter": "Q1",
+    "year": 2022,
+    "title": "2022年一季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2022-04-28/1213163363.PDF",
+    "disclosed_on": "2022-04-28",
+    "announcement_id": "1213163363"
+  },
+  "2021Q1": {
+    "quarter": "Q1",
+    "year": 2021,
+    "title": "2021年第一季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2021-04-29/1209849760.PDF",
+    "disclosed_on": "2021-04-29",
+    "announcement_id": "1209849760"
+  },
+  "2020Q1": {
+    "quarter": "Q1",
+    "year": 2020,
+    "title": "2020年第一季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2020-04-29/1207660749.PDF",
+    "disclosed_on": "2020-04-29",
+    "announcement_id": "1207660749"
+  },
+  "2019Q1": {
+    "quarter": "Q1",
+    "year": 2019,
+    "title": "2019年第一季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2019-04-29/1206118377.PDF",
+    "disclosed_on": "2019-04-29",
+    "announcement_id": "1206118377"
+  },
+  "2018Q1": {
+    "quarter": "Q1",
+    "year": 2018,
+    "title": "2018年第一季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2018-04-28/1204825999.PDF",
+    "disclosed_on": "2018-04-28",
+    "announcement_id": "1204825999"
+  },
+  "2017Q1": {
+    "quarter": "Q1",
+    "year": 2017,
+    "title": "2017年第一季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2017-04-29/1203424926.PDF",
+    "disclosed_on": "2017-04-29",
+    "announcement_id": "1203424926"
+  },
+  "2016Q1": {
+    "quarter": "Q1",
+    "year": 2016,
+    "title": "2016年第一季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2016-04-29/1202264689.PDF",
+    "disclosed_on": "2016-04-29",
+    "announcement_id": "1202264689"
+  },
+  "2025Q2": {
+    "quarter": "Q2",
+    "year": 2025,
+    "title": "2025年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF",
+    "disclosed_on": "2025-08-30",
+    "announcement_id": "1224626653"
+  },
+  "2024Q2": {
+    "quarter": "Q2",
+    "year": 2024,
+    "title": "2024年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-29/1221030552.PDF",
+    "disclosed_on": "2024-08-29",
+    "announcement_id": "1221030552"
+  },
+  "2023Q2": {
+    "quarter": "Q2",
+    "year": 2023,
+    "title": "2023年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217680503.PDF",
+    "disclosed_on": "2023-08-29",
+    "announcement_id": "1217680503"
+  },
+  "2022Q2": {
+    "quarter": "Q2",
+    "year": 2022,
+    "title": "2022年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2022-08-30/1214448631.PDF",
+    "disclosed_on": "2022-08-30",
+    "announcement_id": "1214448631"
+  },
+  "2021Q2": {
+    "quarter": "Q2",
+    "year": 2021,
+    "title": "2021年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2021-08-28/1210897778.PDF",
+    "disclosed_on": "2021-08-28",
+    "announcement_id": "1210897778"
+  },
+  "2020Q2": {
+    "quarter": "Q2",
+    "year": 2020,
+    "title": "2020年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2020-08-29/1208325162.PDF",
+    "disclosed_on": "2020-08-29",
+    "announcement_id": "1208325162"
+  },
+  "2019Q2": {
+    "quarter": "Q2",
+    "year": 2019,
+    "title": "2019年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2019-08-22/1206552266.PDF",
+    "disclosed_on": "2019-08-22",
+    "announcement_id": "1206552266"
+  },
+  "2018Q2": {
+    "quarter": "Q2",
+    "year": 2018,
+    "title": "2018年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2018-08-30/1205357820.PDF",
+    "disclosed_on": "2018-08-30",
+    "announcement_id": "1205357820"
+  },
+  "2017Q2": {
+    "quarter": "Q2",
+    "year": 2017,
+    "title": "2017年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2017-08-29/1203889669.PDF",
+    "disclosed_on": "2017-08-29",
+    "announcement_id": "1203889669"
+  },
+  "2016Q2": {
+    "quarter": "Q2",
+    "year": 2016,
+    "title": "2016年半年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2016-08-29/1202636413.PDF",
+    "disclosed_on": "2016-08-29",
+    "announcement_id": "1202636413"
+  },
+  "2025Q3": {
+    "quarter": "Q3",
+    "year": 2025,
+    "title": "2025年三季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224776127.PDF",
+    "disclosed_on": "2025-10-31",
+    "announcement_id": "1224776127"
+  },
+  "2024Q3": {
+    "quarter": "Q3",
+    "year": 2024,
+    "title": "2024年三季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221574602.PDF",
+    "disclosed_on": "2024-10-31",
+    "announcement_id": "1221574602"
+  },
+  "2023Q3": {
+    "quarter": "Q3",
+    "year": 2023,
+    "title": "2023年三季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-31/1218200103.PDF",
+    "disclosed_on": "2023-10-31",
+    "announcement_id": "1218200103"
+  },
+  "2022Q3": {
+    "quarter": "Q3",
+    "year": 2022,
+    "title": "2022年三季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2022-10-29/1214963402.PDF",
+    "disclosed_on": "2022-10-29",
+    "announcement_id": "1214963402"
+  },
+  "2021Q3": {
+    "quarter": "Q3",
+    "year": 2021,
+    "title": "2021年第三季度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2021-10-29/1211421626.PDF",
+    "disclosed_on": "2021-10-29",
+    "announcement_id": "1211421626"
+  },
+  "2020Q3": {
+    "quarter": "Q3",
+    "year": 2020,
+    "title": "2020年第三季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2020-10-30/1208652623.PDF",
+    "disclosed_on": "2020-10-30",
+    "announcement_id": "1208652623"
+  },
+  "2019Q3": {
+    "quarter": "Q3",
+    "year": 2019,
+    "title": "2019年第三季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2019-10-30/1207038393.PDF",
+    "disclosed_on": "2019-10-30",
+    "announcement_id": "1207038393"
+  },
+  "2018Q3": {
+    "quarter": "Q3",
+    "year": 2018,
+    "title": "2018年第三季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2018-10-30/1205554092.PDF",
+    "disclosed_on": "2018-10-30",
+    "announcement_id": "1205554092"
+  },
+  "2017Q3": {
+    "quarter": "Q3",
+    "year": 2017,
+    "title": "2017年第三季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2017-10-30/1204087643.PDF",
+    "disclosed_on": "2017-10-30",
+    "announcement_id": "1204087643"
+  },
+  "2016Q3": {
+    "quarter": "Q3",
+    "year": 2016,
+    "title": "2016年第三季度报告全文",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2016-10-31/1202802273.PDF",
+    "disclosed_on": "2016-10-31",
+    "announcement_id": "1202802273"
+  },
+  "2025Q4": {
+    "quarter": "Q4",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+    "disclosed_on": "2026-03-28",
+    "announcement_id": "1225045351"
+  },
+  "2024Q4": {
+    "quarter": "Q4",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222881496.PDF",
+    "disclosed_on": "2025-03-25",
+    "announcement_id": "1222881496"
+  },
+  "2023Q4": {
+    "quarter": "Q4",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-27/1219412018.PDF",
+    "disclosed_on": "2024-03-27",
+    "announcement_id": "1219412018"
+  },
+  "2022Q4": {
+    "quarter": "Q4",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF",
+    "disclosed_on": "2023-03-29",
+    "announcement_id": "1216246589"
+  },
+  "2021Q4": {
+    "quarter": "Q4",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2022-03-30/1212730520.PDF",
+    "disclosed_on": "2022-03-30",
+    "announcement_id": "1212730520"
+  },
+  "2020Q4": {
+    "quarter": "Q4",
+    "year": 2020,
+    "title": "2020年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2021-03-30/1209476375.PDF",
+    "disclosed_on": "2021-03-30",
+    "announcement_id": "1209476375"
+  },
+  "2019Q4": {
+    "quarter": "Q4",
+    "year": 2019,
+    "title": "2019年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2020-04-22/1207552329.PDF",
+    "disclosed_on": "2020-04-22",
+    "announcement_id": "1207552329"
+  },
+  "2018Q4": {
+    "quarter": "Q4",
+    "year": 2018,
+    "title": "2018年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2019-03-28/1205949227.PDF",
+    "disclosed_on": "2019-03-28",
+    "announcement_id": "1205949227"
+  },
+  "2017Q4": {
+    "quarter": "Q4",
+    "year": 2017,
+    "title": "2017年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2018-03-28/1204525860.PDF",
+    "disclosed_on": "2018-03-28",
+    "announcement_id": "1204525860"
+  },
+  "2016Q4": {
+    "quarter": "Q4",
+    "year": 2016,
+    "title": "2016年年度报告",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2017-03-29/1203217016.PDF",
+    "disclosed_on": "2017-03-29",
+    "announcement_id": "1203217016"
+  }
+}

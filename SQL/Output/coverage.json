@@ -1,0 +1,942 @@
+{
+  "window": "2016Q1–2025Q4",
+  "companies": 3,
+  "raw_fact_rows": 14905,
+  "quarter_fact_rows": 14686,
+  "quarter_fact_nonnull": 13330,
+  "coverage": [
+    {
+      "ticker": "000001.SZ",
+      "company": "Ping An Bank",
+      "statement": "income",
+      "reported_fact_rows": 1983,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 91,
+      "missing_dates": []
+    },
+    {
+      "ticker": "000001.SZ",
+      "company": "Ping An Bank",
+      "statement": "balance",
+      "reported_fact_rows": 2222,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 79,
+      "missing_dates": []
+    },
+    {
+      "ticker": "000001.SZ",
+      "company": "Ping An Bank",
+      "statement": "cashflow",
+      "reported_fact_rows": 2463,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 158,
+      "missing_dates": []
+    },
+    {
+      "ticker": "002594.SZ",
+      "company": "BYD",
+      "statement": "income",
+      "reported_fact_rows": 1408,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 80,
+      "missing_dates": []
+    },
+    {
+      "ticker": "002594.SZ",
+      "company": "BYD",
+      "statement": "balance",
+      "reported_fact_rows": 2147,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 75,
+      "missing_dates": []
+    },
+    {
+      "ticker": "002594.SZ",
+      "company": "BYD",
+      "statement": "cashflow",
+      "reported_fact_rows": 1249,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 51,
+      "missing_dates": []
+    },
+    {
+      "ticker": "0700.HK",
+      "company": "Tencent Holdings",
+      "statement": "income",
+      "reported_fact_rows": 1045,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 23,
+      "missing_dates": []
+    },
+    {
+      "ticker": "0700.HK",
+      "company": "Tencent Holdings",
+      "statement": "balance",
+      "reported_fact_rows": 1980,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 58,
+      "missing_dates": []
+    },
+    {
+      "ticker": "0700.HK",
+      "company": "Tencent Holdings",
+      "statement": "cashflow",
+      "reported_fact_rows": 408,
+      "dates_with_at_least_one_fact": 40,
+      "expected_dates": 40,
+      "distinct_metrics": 10,
+      "missing_dates": []
+    }
+  ],
+  "balance_identity_checks": [
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2016-03-31",
+      "residual": 0.0,
+      "tolerance": 26811550.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2016-06-30",
+      "residual": 0.0,
+      "tolerance": 28009830.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2016-09-30",
+      "residual": 0.0,
+      "tolerance": 27912380.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2016-12-31",
+      "residual": 0.0,
+      "tolerance": 29534340.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2017-03-31",
+      "residual": 0.0,
+      "tolerance": 30061950.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2017-06-30",
+      "residual": 0.0,
+      "tolerance": 30921420.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2017-09-30",
+      "residual": 0.0,
+      "tolerance": 31374810.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2017-12-31",
+      "residual": 0.0,
+      "tolerance": 32484740.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2018-03-31",
+      "residual": 0.0,
+      "tolerance": 33385720.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2018-06-30",
+      "residual": 0.0,
+      "tolerance": 33673990.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2018-09-30",
+      "residual": 0.0,
+      "tolerance": 33520560.000000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2018-12-31",
+      "residual": 0.0,
+      "tolerance": 34185920.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2019-03-31",
+      "residual": 0.0,
+      "tolerance": 35301800.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2019-06-30",
+      "residual": 0.0,
+      "tolerance": 35907660.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2019-09-30",
+      "residual": 0.0,
+      "tolerance": 37076830.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2019-12-31",
+      "residual": 0.0,
+      "tolerance": 39390700.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2020-03-31",
+      "residual": 0.0,
+      "tolerance": 41322980.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2020-06-30",
+      "residual": 0.0,
+      "tolerance": 41786220.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2020-09-30",
+      "residual": 0.0,
+      "tolerance": 43469210.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2020-12-31",
+      "residual": 0.0,
+      "tolerance": 44685140.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2021-03-31",
+      "residual": 0.0,
+      "tolerance": 45729740.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2021-06-30",
+      "residual": 0.0,
+      "tolerance": 47235200.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2021-09-30",
+      "residual": 0.0,
+      "tolerance": 48530740.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2021-12-31",
+      "residual": 0.0,
+      "tolerance": 49213800.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2022-03-31",
+      "residual": 0.0,
+      "tolerance": 51179490.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2022-06-30",
+      "residual": 0.0,
+      "tolerance": 51087760.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2022-09-30",
+      "residual": 0.0,
+      "tolerance": 51951330.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2022-12-31",
+      "residual": 0.0,
+      "tolerance": 53215140.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2023-03-31",
+      "residual": 0.0,
+      "tolerance": 54558970.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2023-06-30",
+      "residual": 0.0,
+      "tolerance": 55005240.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2023-09-30",
+      "residual": 0.0,
+      "tolerance": 55163880.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2023-12-31",
+      "residual": 0.0,
+      "tolerance": 55871160.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2024-03-31",
+      "residual": 0.0,
+      "tolerance": 57293980.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2024-06-30",
+      "residual": 0.0,
+      "tolerance": 57540330.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2024-09-30",
+      "residual": 0.0,
+      "tolerance": 57459880.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2024-12-31",
+      "residual": 0.0,
+      "tolerance": 57692700.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2025-03-31",
+      "residual": 0.0,
+      "tolerance": 57778580.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2025-06-30",
+      "residual": 0.0,
+      "tolerance": 58749610.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2025-09-30",
+      "residual": 0.0,
+      "tolerance": 57667640.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "000001.SZ",
+      "period_end": "2025-12-31",
+      "residual": 0.0,
+      "tolerance": 59257770.00000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2016-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2016-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2016-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2016-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2017-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2017-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2017-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2017-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2018-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2018-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2018-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2018-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2019-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2019-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2019-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2019-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2020-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2020-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2020-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2020-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2021-03-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2021-06-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2021-09-30",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2021-12-31",
+      "residual": 0.0,
+      "tolerance": 3000000,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2022-03-31",
+      "residual": 0.0,
+      "tolerance": 3170737.6300000004,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2022-06-30",
+      "residual": 0.0,
+      "tolerance": 3459428.81,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2022-09-30",
+      "residual": 0.0,
+      "tolerance": 4262308.5200000005,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2022-12-31",
+      "residual": 0.0,
+      "tolerance": 4938606.46,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2023-03-31",
+      "residual": 0.0,
+      "tolerance": 5471029.61,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2023-06-30",
+      "residual": 0.0,
+      "tolerance": 5911334.07,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2023-09-30",
+      "residual": 0.0,
+      "tolerance": 6232834.960000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2023-12-31",
+      "residual": 0.0,
+      "tolerance": 6795476.7,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2024-03-31",
+      "residual": 0.0,
+      "tolerance": 6777836.210000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2024-06-30",
+      "residual": 0.0,
+      "tolerance": 6862447.100000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2024-09-30",
+      "residual": 0.0,
+      "tolerance": 7642595.15,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2024-12-31",
+      "residual": 0.0,
+      "tolerance": 7833558.550000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2025-03-31",
+      "residual": 0.0,
+      "tolerance": 8405271.450000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2025-06-30",
+      "residual": 0.0,
+      "tolerance": 8463426.430000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2025-09-30",
+      "residual": 0.0,
+      "tolerance": 9019250.91,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "002594.SZ",
+      "period_end": "2025-12-31",
+      "residual": 0.0,
+      "tolerance": 8837298.83,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2016-03-31",
+      "residual": 0.0,
+      "tolerance": 3589970.0000000005,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2016-06-30",
+      "residual": 0.0,
+      "tolerance": 4309590.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2016-09-30",
+      "residual": 0.0,
+      "tolerance": 3527620.0000000005,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2016-12-31",
+      "residual": 0.0,
+      "tolerance": 3958990.0000000005,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2017-03-31",
+      "residual": 0.0,
+      "tolerance": 4357380.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2017-06-30",
+      "residual": 0.0,
+      "tolerance": 4655130.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2017-09-30",
+      "residual": 0.0,
+      "tolerance": 5136180.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2017-12-31",
+      "residual": 0.0,
+      "tolerance": 5546720.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2018-03-31",
+      "residual": 0.0,
+      "tolerance": 6141820.000000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2018-06-30",
+      "residual": 0.0,
+      "tolerance": 6468080.000000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2018-09-30",
+      "residual": 0.0,
+      "tolerance": 6909260.000000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2018-12-31",
+      "residual": 0.0,
+      "tolerance": 7235210.000000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2019-03-31",
+      "residual": 0.0,
+      "tolerance": 7807470.000000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2019-06-30",
+      "residual": 0.0,
+      "tolerance": 8168640.000000001,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2019-09-30",
+      "residual": 0.0,
+      "tolerance": 8562220.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2019-12-31",
+      "residual": 0.0,
+      "tolerance": 9539860.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2020-03-31",
+      "residual": 0.0,
+      "tolerance": 10149450.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2020-06-30",
+      "residual": 0.0,
+      "tolerance": 11595440.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2020-09-30",
+      "residual": 0.0,
+      "tolerance": 11900290.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2020-12-31",
+      "residual": 0.0,
+      "tolerance": 13334250.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2021-03-31",
+      "residual": 0.0,
+      "tolerance": 14231330.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2021-06-30",
+      "residual": 0.0,
+      "tolerance": 15177720.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2021-09-30",
+      "residual": 0.0,
+      "tolerance": 15675840.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2021-12-31",
+      "residual": 0.0,
+      "tolerance": 16123640.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2022-03-31",
+      "residual": 0.0,
+      "tolerance": 14941580.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2022-06-30",
+      "residual": 0.0,
+      "tolerance": 14596690.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2022-09-30",
+      "residual": 0.0,
+      "tolerance": 14781430.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2022-12-31",
+      "residual": 0.0,
+      "tolerance": 15781310.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2023-03-31",
+      "residual": 0.0,
+      "tolerance": 15172060.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2023-06-30",
+      "residual": 0.0,
+      "tolerance": 15375030.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2023-09-30",
+      "residual": 0.0,
+      "tolerance": 15412330.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2023-12-31",
+      "residual": 0.0,
+      "tolerance": 15772460.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2024-03-31",
+      "residual": 0.0,
+      "tolerance": 16466770.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2024-06-30",
+      "residual": 0.0,
+      "tolerance": 16549700.000000002,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2024-09-30",
+      "residual": 0.0,
+      "tolerance": 17233570.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2024-12-31",
+      "residual": 0.0,
+      "tolerance": 17809950.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2025-03-31",
+      "residual": 0.0,
+      "tolerance": 19182800.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2025-06-30",
+      "residual": 0.0,
+      "tolerance": 20133100.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2025-09-30",
+      "residual": 0.0,
+      "tolerance": 20732720.0,
+      "within_tolerance": true
+    },
+    {
+      "ticker": "0700.HK",
+      "period_end": "2025-12-31",
+      "residual": 0.0,
+      "tolerance": 20389860.0,
+      "within_tolerance": true
+    }
+  ],
+  "boundary": "Coverage means at least one extracted line item, not complete line-by-line statements. Missing metrics are not zero; bank-specific metrics may be structurally inapplicable."
+}
