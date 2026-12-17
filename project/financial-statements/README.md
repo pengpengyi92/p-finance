@@ -9,6 +9,7 @@ SQLAlchemy models, SQLite snapshots and derived research output from private wor
 |---|---|---|
 | Tencent Holdings (0700.HK) | FY2016–FY2025 consolidated IFRS, three statements | [Tencent database and analysis](tencent/) |
 | Ping An Bank (000001.SZ) | FY2016–FY2025 CAS/ASBE, three statements (bank-only then consolidated group) | [Ping An Bank database and analysis](ping-an-bank/) |
+| Shenzhen Capchem Technology (300037.SZ) | FY2016–FY2025 consolidated CAS/ASBE, three statements | [Capchem database and analysis](capchem/) |
 
 ## Contributing new companies
 

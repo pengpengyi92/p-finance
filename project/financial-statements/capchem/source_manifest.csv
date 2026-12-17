@@ -1,0 +1,6 @@
+report_year,coverage,source_url,pdf_sha256,balance_pages,income_pages,cashflow_pages
+2017,"2016,2017",https://static.cninfo.com.cn/finalpage/2018-03-27/1204519600.PDF,943d40b95a8935bc3202b8872351b7a0f1a0a4cbf3dc112da952ccc31aad0f35,"[8, 9]","[10, 11]","[14, 15]"
+2019,"2018,2019",https://static.cninfo.com.cn/finalpage/2020-04-24/1207586823.PDF,7b8582cf78a0dfb5ad0529cda16325dc9c452782f074c66e6d0fda1041f0ad80,"[89, 90, 91, 92]","[95, 96, 97, 98]","[100, 101, 102]"
+2021,"2020,2021",https://static.cninfo.com.cn/finalpage/2022-03-29/1212707279.PDF,297dcaf17eff81718d81b1835a85f8426afb5e684564a0b0d530d4e3d12ebfd5,"[104, 105, 106, 107]","[109, 110, 111, 112]","[114, 115, 116]"
+2023,"2022,2023",https://static.cninfo.com.cn/finalpage/2024-04-02/1219493133.PDF,4813995ebebb1ebe385c7c06f6536646a9a6700821c9522554749ea9447def29,"[10, 11, 12]","[13, 14]","[17, 18]"
+2025,"2024,2025",https://static.cninfo.com.cn/finalpage/2026-03-24/1225026298.PDF,aa35d51c19e3fda0629fc9b7b0e692e3ec81a6d345a05aa5a36eb8b642483fba,"[10, 11, 12]","[13, 14]","[17, 18]"
